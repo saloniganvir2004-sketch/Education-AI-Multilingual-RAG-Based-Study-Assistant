@@ -44,3 +44,40 @@ uploads/
 EducationAI-Release.zip
 EducationAI-Release/
 backend/models/*.bin
+
+# Node
+node_modules/
+.next/
+
+# Environment
+*.env
+.env.*
+
+# Documents & Media
+*.pdf
+*.docx
+*.pptx
+*.ppt
+*.mp3
+*.mp4
+*.wav
+*.png
+*.jpg
+*.jpeg
+
+# Database
+*.sql
+*.dump
+*.sqlite
+*.sqlite3
+
+# Redis
+dump.rdb
+
+# Coverage
+.coverage
+htmlcov/
+
+# Temporary
+*.bak
+*.tmp
