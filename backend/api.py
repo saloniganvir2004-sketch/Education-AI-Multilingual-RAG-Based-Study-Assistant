@@ -85,7 +85,7 @@ from qa_crud import (
 )
 
 app = FastAPI(
-    title="Education AI API",
+    title="EduNexus AI API",
     version="3.0"
 )
 
@@ -137,7 +137,7 @@ def get_backend_user_id(
 def home():
 
     return {
-        "message": "Education AI API Running",
+        "message": "EduNexus AI API Running",
         "status": "healthy"
     }
 

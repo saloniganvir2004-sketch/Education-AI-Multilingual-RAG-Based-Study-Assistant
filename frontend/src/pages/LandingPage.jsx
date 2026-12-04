@@ -18,7 +18,7 @@ export default function LandingPage() {
         <div className="backdrop-blur-xl bg-white/10 border border-cyan-400/30 rounded-3xl px-12 py-12 text-center max-w-4xl">
 
           <h1 className="text-7xl font-extrabold text-cyan-300 drop-shadow-lg">
-            Education AI
+            EduNexus AI
           </h1>
 
           <p className="mt-6 text-2xl text-white">

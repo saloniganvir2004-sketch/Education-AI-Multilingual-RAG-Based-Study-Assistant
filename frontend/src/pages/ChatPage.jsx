@@ -252,7 +252,7 @@ export default function ChatPage() {
         <main className="flex-1 flex flex-col p-6">
           <BackButton />
           <div className="mb-5 backdrop-blur-xl bg-white/10 border border-cyan-400/20 rounded-3xl p-5">
-            <h1 className="text-4xl font-bold text-cyan-300">Education AI</h1>
+            <h1 className="text-4xl font-bold text-cyan-300">EduNexus AI</h1>
             <div className="mt-2 text-cyan-100 text-sm space-y-1">
               <div><span className="font-semibold">Subject:</span> {activeSubject}</div>
               <div><span className="font-semibold">Topic:</span> {activeTopic}</div>

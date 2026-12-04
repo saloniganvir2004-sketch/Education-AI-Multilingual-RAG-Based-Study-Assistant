@@ -5,7 +5,7 @@ export default function HeroSection() {
       <div className="backdrop-blur-xl bg-white/10 border border-white/20 rounded-3xl p-10 max-w-4xl text-center">
 
         <h1 className="text-7xl font-extrabold bg-gradient-to-r from-cyan-300 to-blue-400 bg-clip-text text-transparent">
-          Education AI
+          EduNexus AI
         </h1>
 
         <p className="mt-6 text-xl text-slate-200">
