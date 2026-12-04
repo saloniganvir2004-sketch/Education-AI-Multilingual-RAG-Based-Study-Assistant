@@ -1,8 +1,10 @@
-# Education AI – Multilingual RAG-Based Study Assistant
+# EduNexus AI
+
+### Multilingual RAG-Based Study Assistant
 
 ## Overview
 
-Education AI is a multilingual Retrieval-Augmented Generation (RAG) based educational assistant that enables students to ask questions from uploaded study materials. The system supports English, Hindi, and Hinglish queries and retrieves relevant information from uploaded documents before generating accurate, context-aware answers using OpenAI models.
+EduNexus AI is a multilingual Retrieval-Augmented Generation (RAG) based educational assistant that enables students to ask questions from uploaded study materials. The system supports English, Hindi, and Hinglish queries and retrieves relevant information from uploaded documents before generating accurate, context-aware answers using OpenAI models.
 
 The project consists of a FastAPI backend and a React frontend, using PostgreSQL with pgvector for semantic search and Redis for caching.
 
